@@ -6,7 +6,7 @@
   (* equal contribution)
 - Paper: TBA
 
-For questions, reach out at darya.taratynova@mbzua.ac.ae
+For questions, reach out at darya.taratynova@mbzuai.ac.ae
 
 ## Structure
 
